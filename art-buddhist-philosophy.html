@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Art & Buddhist Philosophy</title>
+  <meta name="description" content="A concise, structured overview of how Buddhist philosophy informs art across traditions, functions, and contemporary practice." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted-text: #4b5563;
+      --accent: #2563eb;
+      --accent-weak: #dbeafe;
+      --surface: #f8fafc;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1020;
+        --text: #e5e7eb;
+        --muted-text: #a1a1aa;
+        --accent: #60a5fa;
+        --accent-weak: #172554;
+        --surface: #0f172a;
+        --border: #1f2937;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.6;
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 120% -10%, var(--accent-weak), transparent 40%), var(--bg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(8px);
+      background: color-mix(in srgb, var(--bg) 70%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    header .inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-mark {
+      width: 28px; height: 28px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent), #fff 70%) 100%);
+      box-shadow: 0 6px 24px color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+    .brand h1 { font-size: 18px; margin: 0; letter-spacing: 0.3px; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 14px; margin: 0; padding: 0; list-style: none; }
+    nav a { font-size: 14px; color: var(--muted-text); }
+
+    main { padding: 28px 0 60px; }
+    .hero { padding: 28px 0 10px; }
+    .hero h2 { font-size: 34px; line-height: 1.2; margin: 8px 0 8px; }
+    .hero p { color: var(--muted-text); margin: 0; }
+
+    .toc {
+      margin: 20px 0 32px; padding: 18px; border: 1px solid var(--border);
+      border-radius: 12px; background: var(--surface);
+    }
+    .toc h3 { margin: 0 0 8px; font-size: 16px; color: var(--muted-text); }
+    .toc ul { margin: 0; padding-left: 16px; columns: 2; gap: 24px; }
+    .toc li { margin: 6px 0; }
+    @media (max-width: 720px) { .toc ul { columns: 1; } }
+
+    section { scroll-margin-top: 84px; }
+    h3 { font-size: 22px; margin: 28px 0 10px; }
+    h4 { font-size: 18px; margin: 18px 0 6px; color: var(--muted-text); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 16px 6px;
+      margin: 16px 0 8px;
+    }
+    ul { margin: 8px 0 16px; }
+    .muted { color: var(--muted-text); }
+
+    .back-to-top { display: inline-block; margin-top: 10px; font-size: 14px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 0 60px; margin-top: 40px; color: var(--muted-text);
+    }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;
+    }
+    .skip-link:focus { left: 12px; top: 12px; width: auto; height: auto; padding: 8px 10px; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); }
+  </style>
+</head>
+<body id="top">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header>
+    <div class="container inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <h1>Art & Buddhist Philosophy</h1>
+      </div>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#thesis">Thesis</a></li>
+          <li><a href="#foundations">Foundations</a></li>
+          <li><a href="#functions">Functions</a></li>
+          <li><a href="#traditions">Traditions</a></li>
+          <li><a href="#aesthetics">Aesthetics</a></li>
+          <li><a href="#tensions">Debates</a></li>
+          <li><a href="#contemporary">Today</a></li>
+          <li><a href="#readings">Readings</a></li>
+          <li><a href="#essay">Essay</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero" id="thesis">
+      <p class="muted">A concise, structured overview</p>
+      <h2>Art as Soteriological Technology</h2>
+      <p>
+        In Buddhism, art is an instrument for awakening: empty forms that, via
+        skillful means, reshape perception and conduct toward freedom from greed,
+        aversion, and delusion.
+      </p>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <div class="toc card" role="navigation" aria-labelledby="toc-heading">
+      <h3 id="toc-heading">On this page</h3>
+      <ul>
+        <li><a href="#foundations">Philosophical foundations</a></li>
+        <li><a href="#functions">What Buddhist art does</a></li>
+        <li><a href="#traditions">Major traditions and forms</a></li>
+        <li><a href="#aesthetics">Aesthetic logics in practice</a></li>
+        <li><a href="#tensions">Tensions and debates</a></li>
+        <li><a href="#contemporary">Contemporary developments</a></li>
+        <li><a href="#readings">Suggested readings</a></li>
+        <li><a href="#essay">Use as essay outline</a></li>
+      </ul>
+    </div>
+
+    <section id="foundations">
+      <h3>Philosophical foundations</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Emptiness (śūnyatā)</strong>: Images lack inherent essence; their value lies in how they condition the mind and action.</li>
+          <li><strong>Impermanence (anicca)</strong>: Ephemeral works—such as sand mandalas—enact non-clinging and passing away.</li>
+          <li><strong>Non-self (anātman)</strong>: Art that de-centers authorship (e.g., ensō, anonymous icons) tempers ego-identification.</li>
+          <li><strong>Dependent origination (pratītyasamutpāda)</strong>: Mandalas and temple plans model interdependence (e.g., Indra’s Net).</li>
+          <li><strong>Compassion and upāya</strong>: Beauty functions as skillful means—pedagogical, therapeutic, and orienting in practice.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="functions">
+      <h3>What Buddhist art does</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Devotional & ritual</strong>: Icons, stupas, circumambulation, consecration rites focus intention and faith.</li>
+          <li><strong>Meditative supports</strong>: Visualization (deity yoga, raigō), kasina objects, mudrā and āsana semantics.</li>
+          <li><strong>Didactic narration</strong>: Jātaka tales and Buddha-life cycles provide moral exemplars.</li>
+          <li><strong>Protective & efficacious</strong>: Dhāraṇī, amulets, prayer flags; art as conduit of vows and blessing.</li>
+          <li><strong>Merit-making & patronage</strong>: Commissioning and preserving works generate puṇya.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="traditions">
+      <h3>Major traditions and characteristic forms</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Early India</strong>: From aniconic symbols (footprints, empty throne) to anthropomorphic Buddhas (Gandhāra/Mathurā).</li>
+          <li><strong>Theravāda</strong>: Stupas/chedis, mural cycles, Buddha footprints; Sri Lanka and SE Asia bronze and lacquer.</li>
+          <li><strong>Mahāyāna</strong>: Bodhisattva imagery, Pure Land triads, cave-temple programs (Ajanta, Dunhuang, Longmen).</li>
+          <li><strong>Zen/Chan</strong>: Sumi-e, ensō, koan calligraphy, tea ceremony, rock gardens; wabi-sabi, ma, yūgen.</li>
+          <li><strong>Vajrayāna</strong>: Thangkas, tsa-tsa, geometric mandalas, wrathful deities; strict iconometry and color canons.</li>
+          <li><strong>Architecture</strong>: Stupas and pagodas as 3D mandalas (e.g., Borobudur’s vertical soteriological map).</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="aesthetics">
+      <h3>Aesthetic logics in practice</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Canons & symbolism</strong>: Proportional grids, color codes (white—purity; blue—space), attribute sets.</li>
+          <li><strong>Gesture & posture</strong>: Mudrā and āsana encode teachings and meditative states.</li>
+          <li><strong>Materials & consecration</strong>: Pigments, gold leaf, relics; prāṇa-pratiṣṭhā “ensouls” images for ritual use.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="tensions">
+      <h3>Tensions and debates</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Attachment vs liberation</strong>: Sensuous form can seduce clinging; the counter is framing art as upāya.</li>
+          <li><strong>Monastic restraint</strong>: Vinaya discourages entertainment; sacred art is justified as pedagogical and ritual.</li>
+          <li><strong>Iconoclasm & politics</strong>: Destruction (e.g., Bamiyan Buddhas) and state patronage reveal worldly entanglements.</li>
+          <li><strong>Aniconism revisited</strong>: “No images” is nuanced; symbols and narrative reliefs were always present.</li>
+          <li><strong>Commerce & ethics</strong>: Sacred/market boundaries, appropriation, and conserving works intended to be ephemeral.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="contemporary">
+      <h3>Contemporary developments</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Mindfulness & therapy</strong>: Mandala coloring, contemplative arts, community healing practices.</li>
+          <li><strong>Global aesthetics</strong>: Diasporic reinterpretations, digital mandalas, eco-art echoing interdependence.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="readings">
+      <h3>Suggested readings</h3>
+      <div class="card">
+        <ul>
+          <li><strong>Ananda K. Coomaraswamy</strong>: The transformation of nature in art (Indic context).</li>
+          <li><strong>Robert E. Fisher</strong>: Buddhist Art and Architecture.</li>
+          <li><strong>John Powers</strong>: Introduction to Tibetan Buddhism (art in practice).</li>
+          <li><strong>D. T. Suzuki / Shin’ichi Hisamatsu</strong>: Zen and aesthetic principles.</li>
+          <li><strong>Patricia Berger / Stephen Teiser</strong>: Ritual art and cave-temple programs.</li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <section id="essay">
+      <h3>Use this as a short essay outline</h3>
+      <div class="card">
+        <h4>Thesis</h4>
+        <p>Art is a soteriological technology: empty forms that reshape perception and conduct toward awakening.</p>
+        <h4>Body</h4>
+        <ul>
+          <li>Philosophical grounding: emptiness, impermanence, non-self, interdependence, upāya.</li>
+          <li>Functions: devotional, meditative, didactic, protective, merit-making.</li>
+          <li>Cross-tradition survey: Theravāda, Mahāyāna, Vajrayāna, Zen, architecture.</li>
+          <li>Debates & ethics: attachment, monastic norms, iconoclasm, commerce, conservation.</li>
+          <li>Contemporary relevance: mindfulness, global aesthetics, ecology.</li>
+        </ul>
+        <h4>Conclusion</h4>
+        <p>Art’s efficacy lies not in inherent beauty but in its capacity to reduce unwholesome states and cultivate wisdom and compassion.</p>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© <span id="year"></span> Art & Buddhist Philosophy. Built as a single, self-contained HTML page.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
